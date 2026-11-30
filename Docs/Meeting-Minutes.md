@@ -238,7 +238,6 @@
 - Reviewed the final presentation and demo guidelines and discussed what needed to be presented.
 - Discussed how to divide the presentation between team members and what each member would demonstrate and explain.
 - Discussed the final preparations for the recorded video demonstration and project submission.
-
 ### Decisions/Action Items
 - Complete any remaining tasks and fix any issues identified during the final review.
 - Make sure all required documentation and completed work are available in the GitHub repository.
