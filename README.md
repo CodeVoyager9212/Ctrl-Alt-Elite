@@ -27,7 +27,6 @@
 ---
 
 ## Project Description
-## Project Description
 CareerConnect is a website for finding jobs and tracking applications that helps job seekers manage their job search in one place. Users can create profiles, upload their resumes, search and save jobs, apply for positions, and track their applications through different statuses, including Applied, Under Review, Interview, Offered, and Rejected. Users can also receive notifications and view analytics related to their job applications. Recruiters can post and manage job listings, review applicants, and update application statuses. CareerConnect also includes Generative AI features for resume feedback and job matching suggestions.
 
 ---
@@ -42,7 +41,7 @@ CareerConnect provides one platform where job seekers can manage their job searc
 
 ---
 
-## Proposed Features
+## Features
 ### Main Features
 - User registration and authentication
 - User and recruiter profile management
@@ -63,6 +62,7 @@ CareerConnect provides one platform where job seekers can manage their job searc
 
 ### Team-Proposed Feature
 - Mock Interview Practice
+
 ---
 
 ## Technologies
@@ -84,6 +84,7 @@ CareerConnect provides one platform where job seekers can manage their job searc
 
 ### Deployment
 - **Vercel:** Used to deploy the CareerConnect website.
+
 ---
 
 ## Setup Instructions
