@@ -27,7 +27,8 @@
 ---
 
 ## Project Description
-CareerConnect is a website for finding jobs and tracking applications that helps job seekers keep track of their career path all in one place. Users are able to make profiles, upload their résumés, find jobs, save jobs, apply to jobs, and track their process with different states including Applied, Interview, Offered, and Rejected. Recruiters are able to post and manage job listings, review applicants, and change the application states. CareerConnect will also include two Generative AI features: AI-powered résumé feedback and AI-based job matching suggestions.
+## Project Description
+CareerConnect is a website for finding jobs and tracking applications that helps job seekers manage their job search in one place. Users can create profiles, upload their resumes, search and save jobs, apply for positions, and track their applications through different statuses, including Applied, Under Review, Interview, Offered, and Rejected. Users can also receive notifications and view analytics related to their job applications. Recruiters can post and manage job listings, review applicants, and update application statuses. CareerConnect also includes Generative AI features for resume feedback and job matching suggestions.
 
 ---
 
@@ -37,29 +38,31 @@ Job seekers often use different websites and tools to search for jobs, manage th
 ---
 
 ## Proposed Solution
-CareerConnect provides one platform where job seekers can manage their job search and applications. Users can create a profile, upload their resume, search and save jobs, apply for positions, and track the status of each application. Recruiters can post job opportunities and manage applicants. The platform will also include two Generative AI features to provide résumé feedback and suggest relevant job matches.
+CareerConnect provides one platform where job seekers can manage their job search and applications. Users can create a profile, upload their resume, search and save jobs, apply for positions, and track the status of each application. Recruiters can post job opportunities and manage applicants. The platform also includes two Generative AI features to provide resume feedback and suggest relevant job matches.
 
 ---
 
 ## Proposed Features
 ### Main Features
 - User registration and authentication
-- User profile management
+- User and recruiter profile management
 - Resume upload and management
 - Job posting and management
 - Job search and filtering
-- Job applications
+- Job application submission
 - Application status tracking
 - Application history
+- Recruiter dashboard and candidate management
 - Notifications and reminders
+- Application analytics dashboard
 - Saved jobs
-- Generative AI for résumé feedback and job matching
 
-### Additional Proposed Features
-- **Job Application Streaks:** Allow users to build a streak by consistently applying for jobs and track their progress over time.
-- **Application Map:** Show the locations of companies the user has applied to on a map for better visualization.
-- **Job Comparison:** Allow users to compare multiple job opportunities side by side, such as salary, location, requirements, and other important information.
+### AI-Enhanced Features
+- AI-powered resume feedback
+- AI-based job matching suggestions
 
+### Team-Proposed Feature
+- Mock Interview Practice
 ---
 
 ## Technologies
@@ -73,6 +76,14 @@ CareerConnect provides one platform where job seekers can manage their job searc
 - **Supabase:** Used to manage the backend of the application, including user authentication and application data.
 - **SQL:** Used to manage and work with data stored in the database.
 
+### Testing and Quality Assurance
+- **Vitest:** Used to create and run unit tests.
+- **ESLint:** Used to check code quality and coding standards.
+- **Semgrep:** Used to perform static code analysis and identify potential code issues.
+- **GitHub Actions:** Used to automate testing, code quality checks, static analysis, and production builds.
+
+### Deployment
+- **Vercel:** Used to deploy the CareerConnect website.
 ---
 
 ## Setup Instructions
