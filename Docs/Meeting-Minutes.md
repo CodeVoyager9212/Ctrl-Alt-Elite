@@ -209,3 +209,39 @@
 - Prepare the project for the Sprint 3 TA demonstration.
 --------------------------------------------------------------------------------------------------------------------------------------------
 # Sprint 4 — Meeting Minutes
+
+## Meeting 14 – November 21, 2026
+**Duration:** 2 hours
+
+**Members Present:** Philopater, Peter, Alfred, Arman, Anas, Omar
+### Discussion
+- Reviewed the Sprint 4 guidelines and discussed all the requirements for the final sprint.
+- Reviewed the overall progress of the project and identified the remaining work.
+- Discussed the additional features and improvements that could be implemented during Sprint 4.
+- Discussed the testing, code review, static analysis, and documentation requirements.
+- Divided the remaining tasks among team members and discussed what each member needed to complete before the final submission.
+### Decisions/Action Items
+- Each member will work on their assigned Sprint 4 tasks.
+- Complete and test the remaining features and fix any existing issues.
+- Continue improving the code quality and organization of the GitHub repository.
+- Update the project documentation, contribution logs, and AI logs.
+- Review the completed work during the final team meeting.
+--------------------------------------------------------------------------------------------------------------------------------------------
+## Meeting 15 – November 29, 2026
+**Duration:** 3 hours
+
+**Members Present:** Philopater, Peter, Alfred, Arman, Anas, Omar
+### Discussion
+- Reviewed the overall progress of Sprint 4 and went through the project requirements to make sure everything was covered.
+- Reviewed the implemented features, remaining tasks, and any final improvements needed.
+- Checked the GitHub repository, including its organization, documentation, project board, milestones, tests, pull requests, and CI pipeline.
+- Reviewed the final presentation and demo guidelines and discussed what needed to be presented.
+- Discussed how to divide the presentation between team members and what each member would demonstrate and explain.
+- Discussed the final preparations for the recorded video demonstration and project submission.
+
+### Decisions/Action Items
+- Complete any remaining tasks and fix any issues identified during the final review.
+- Make sure all required documentation and completed work are available in the GitHub repository.
+- Finalize the presentation order and speaking responsibilities for each team member.
+- Prepare the required GitHub pages and features for the live demonstration.
+- Make sure everyone is prepared for the final presentation on November 30.
