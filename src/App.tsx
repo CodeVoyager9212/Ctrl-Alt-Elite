@@ -14,11 +14,11 @@ import LandingPage from "./pages/LandingPage";
 import LoginPage from "./pages/LoginPage";
 import SignupPage from "./pages/SignupPage";
 import ProfilePage from "./pages/ProfilePage";
+import InterviewPracticePage from "./pages/InterviewPracticePage";
 import ResumePage from "./pages/ResumePage";
 import FindJobsPage from "./pages/FindJobsPage";
 import ApplicationsPage from "./pages/ApplicationsPage";
 import DashboardPage from "./pages/DashboardPage";
-import PlaceholderPage from "./pages/PlaceholderPage";
 import RecruiterJobsPage from "./pages/recruiter/RecruiterJobsPage";
 import CreateJobPage from "./pages/recruiter/CreateJobPage";
 import JobApplicantsPage from "./pages/recruiter/JobApplicantsPage";
@@ -328,7 +328,7 @@ function App() {
 
           <Route
             path="/find-jobs"
-            element={<FindJobsPage />}
+            element={<FindJobsPage key="find-jobs" />}
           />
 
           <Route
@@ -338,13 +338,7 @@ function App() {
 
           <Route
             path="/saved-jobs"
-            element={
-              <PlaceholderPage
-                eyebrow="Your shortlist"
-                title="Saved Jobs"
-                description="Saved jobs are not implemented yet."
-              />
-            }
+            element={<FindJobsPage key="saved-jobs" savedOnly />}
           />
 
           <Route
@@ -356,6 +350,7 @@ function App() {
             path="/profile"
             element={<ProfilePage />}
           />
+          <Route path="/interview-practice" element={<InterviewPracticePage />} />
 
           <Route
             path="/notifications"

@@ -185,6 +185,18 @@ export type Database = {
         Update: ResumeUpdate;
         Relationships: [];
       };
+      saved_jobs: {
+        Row: { user_id: string; job_id: string; created_at: string };
+        Insert: { user_id: string; job_id: string };
+        Update: never;
+        Relationships: [{
+          foreignKeyName: "saved_jobs_job_id_fkey";
+          columns: ["job_id"];
+          isOneToOne: false;
+          referencedRelation: "jobs";
+          referencedColumns: ["id"];
+        }];
+      };
       jobs: {
         Row: JobRow;
         Insert: JobInsert;
