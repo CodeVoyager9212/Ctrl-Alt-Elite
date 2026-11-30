@@ -5,6 +5,11 @@ import JobCard from "./JobCard";
 type JobListProps = {
   jobs: JobRow[];
   selectedJobId: string | null;
+  savedJobIds: ReadonlySet<string>;
+  savingJobIds: ReadonlySet<string>;
+  savedOnly: boolean;
+  canSave: boolean;
+  onToggleSave: (jobId: string) => void;
   onSelectJob: (job: JobRow) => void;
 };
 
@@ -12,7 +17,14 @@ export default function JobList({
   jobs,
   selectedJobId,
   onSelectJob,
+  savedJobIds,
+  savingJobIds,
+  savedOnly,
+  canSave,
+  onToggleSave,
 }: JobListProps) {
+  if (jobs.length === 0 && savedOnly) return null;
+
   if (jobs.length === 0) {
     return (
       <div className="job-list__empty" role="status">
@@ -28,12 +40,12 @@ export default function JobList({
   return (
     <section
       className="job-list"
-      aria-label="Available job opportunities"
+      aria-label={savedOnly ? "Saved jobs" : "Available job opportunities"}
     >
       <div className="job-list__header">
         <p>
           <strong>{jobs.length}</strong>{" "}
-          {jobs.length === 1 ? "job" : "jobs"} available
+          {jobs.length === 1 ? "job" : "jobs"} {savedOnly ? "saved" : "available"}
         </p>
       </div>
 
@@ -44,6 +56,9 @@ export default function JobList({
             job={job}
             isSelected={selectedJobId === job.id}
             onSelect={onSelectJob}
+            isSaved={savedJobIds.has(job.id)}
+            saveDisabled={!canSave || savingJobIds.has(job.id)}
+            onToggleSave={onToggleSave}
           />
         ))}
       </div>

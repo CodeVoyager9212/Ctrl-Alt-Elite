@@ -29,6 +29,7 @@ const NAVIGATION_ITEMS = [
   { label: "My Résumés", path: "/resumes", icon: "▤" },
   { label: "Notifications", path: "/notifications", icon: "◷" },
   { label: "Profile", path: "/profile", icon: "◉" },
+  { label: "Interview Practice", path: "/interview-practice", icon: "?" },
 ] as const;
 
 function getInitialAccountSummary(user: User): AccountSummary {

@@ -3,6 +3,9 @@ import type { JobRow } from "../../types/database";
 type JobCardProps = {
   job: JobRow;
   isSelected: boolean;
+  isSaved: boolean;
+  saveDisabled: boolean;
+  onToggleSave: (jobId: string) => void;
   onSelect: (job: JobRow) => void;
 };
 
@@ -46,6 +49,9 @@ export default function JobCard({
   job,
   isSelected,
   onSelect,
+  isSaved,
+  saveDisabled,
+  onToggleSave,
 }: JobCardProps) {
   return (
     <article
@@ -63,6 +69,25 @@ export default function JobCard({
             year: "numeric",
           })}
         </span>
+        <button
+          type="button"
+          className="job-card__heart"
+          aria-label={`Save ${job.title}`}
+          title={isSaved ? "Remove from Saved Jobs" : "Save job"}
+          aria-pressed={isSaved}
+          disabled={saveDisabled}
+          onClick={() => onToggleSave(job.id)}
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M20.8 8.5c0 4.4-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.5a4.5 4.5 0 0 1 8.8-1.3 4.5 4.5 0 0 1 8.8 1.3Z"
+              fill={isSaved ? "currentColor" : "none"}
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </button>
       </div>
 
       <h2 className="job-card__title">{job.title}</h2>

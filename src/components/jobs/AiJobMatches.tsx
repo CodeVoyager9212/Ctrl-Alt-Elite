@@ -89,7 +89,11 @@ export default function AiJobMatches({ onViewJob }: Props) {
         <div>
           <span className="job-filters__eyebrow">Personalized discovery</span>
           <h2 id="ai-matches-title">AI Matches</h2>
-          <p>CareerConnect compares your current profile and primary resume with available jobs.</p>
+          <p>
+            When you generate or refresh matches, CareerConnect sends your primary résumé, relevant
+            profile information, and candidate job listings to Google Gemini to rank jobs and
+            explain your matches.
+          </p>
         </div>
         {hasSaved && state?.hasPrimaryResume && (
           <button className="job-card__button" type="button" disabled={generating || state.generating} onClick={() => void generate("refresh")}>
