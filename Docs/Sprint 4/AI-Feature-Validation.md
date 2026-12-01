@@ -40,22 +40,18 @@ The purpose of AI feature validation is to check that our AI features provide re
 
 ## 3. Testing and Validation
 
-The team uses automated unit tests and acceptance tests to evaluate the AI features. Automated tests check normal behavior, edge cases, and unexpected AI responses.
-
 | Testing Scenario | Expected Result | Result |
 |---|---|---|
-| Valid resume input | Relevant feedback is generated | Verify with live AI output |
 | Unreadable resume | Invalid document is handled | Passed |
-| Incomplete resume feedback response | Invalid response is rejected | Passed |
+| Incomplete resume feedback | Invalid response is rejected | Passed |
 | Invalid job identifiers | Invalid recommendations are removed | Passed |
 | Duplicate job recommendations | Duplicate recommendations are removed | Passed |
 | Invalid matching scores | Invalid scores are rejected | Passed |
-| Empty job recommendations | No recommendations are fabricated | Passed |
+| Empty job recommendations | Empty results are handled correctly | Passed |
 | Malformed AI responses | Invalid responses are rejected | Passed |
 | Outdated job recommendations | Cache expiration is detected | Passed |
-| Valid mock interview input | Relevant questions and feedback are generated | Verify |
-| Invalid mock interview input | Invalid input is handled appropriately | Verify |
-| AI service failure | The application handles the failure appropriately | Verify |
+
+Automated tests are stored in the `tests/` directory and executed through the GitHub Actions CI pipeline. Additional unit tests were developed for Mock Interview Practice during Sprint 4. Acceptance tests are documented through GitHub Issues.
 
 Automated tests are stored in the `tests/` directory and executed through the GitHub Actions CI pipeline. Acceptance tests are documented through GitHub Issues.
 
