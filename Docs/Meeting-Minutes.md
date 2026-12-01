@@ -228,7 +228,7 @@
 - Review the completed work during the final team meeting.
 --------------------------------------------------------------------------------------------------------------------------------------------
 ## Meeting 15 – November 29, 2026
-**Duration:** 3 hours
+**Duration:** 7 hours
 
 **Members Present:** Philopater, Peter, Alfred, Arman, Anas, Omar
 ### Discussion
