@@ -31,18 +31,21 @@ The purpose of AI feature validation is to check that our AI features provide re
 ### AI Mock Interview Practice
 
 - **Purpose:** Help users prepare for job interviews.
-- **Inputs:** Interview practice information and user answers.
-- **Prompt Objective:** Generate relevant interview questions and provide constructive feedback based on the user's responses.
-- **Expected Output:** Interview questions, feedback, and suggestions for improvement.
-- **Validation:** Check that questions and feedback are relevant to the interview and the user's answers.
-- **Failure Handling:** Test how the feature handles invalid inputs, incomplete responses, and unsuccessful AI requests.
+- **Inputs:** Job posting information, interview questions, and user answers.
+- **AI Model:** Google Gemini.
+- **Prompt Objective:** Generate relevant interview questions and provide constructive feedback based on the user's answers.
+- **Expected Output:** Interview questions, strengths, areas for improvement, example answers, and five Quick Review questions with sample answers.
+- **Validation:** Validate interview history, prevent repeated questions, check generated responses, and verify the Quick Review format.
+- **Failure Handling:** Reject invalid interview history, empty or excessively long answers, invalid AI responses, and handle AI service failures.
 - **Limitations:** AI feedback may contain inaccuracies and does not guarantee success in an actual interview.
 
 ## 3. Testing and Validation
 
+The team uses automated unit tests and acceptance tests to evaluate the AI features, including normal behavior, edge cases, and failure handling.
+
 | Testing Scenario | Expected Result | Result |
 |---|---|---|
-| Unreadable resume | Invalid document is handled | Passed |
+| Unreadable resume | Unreadable document is handled | Passed |
 | Incomplete resume feedback | Invalid response is rejected | Passed |
 | Invalid job identifiers | Invalid recommendations are removed | Passed |
 | Duplicate job recommendations | Duplicate recommendations are removed | Passed |
@@ -50,10 +53,16 @@ The purpose of AI feature validation is to check that our AI features provide re
 | Empty job recommendations | Empty results are handled correctly | Passed |
 | Malformed AI responses | Invalid responses are rejected | Passed |
 | Outdated job recommendations | Cache expiration is detected | Passed |
+| Valid interview history | Valid interview history is accepted | Passed |
+| Invalid interview history | Invalid interview history is rejected | Passed |
+| Opening interview question | An opening question is returned | Passed |
+| Completed mock interview | Feedback is returned after three answers | Passed |
+| Repeated interview questions | Duplicate questions are rejected | Passed |
+| AI provider failure | HTTP 503 error is handled | Passed |
+| Valid Quick Review response | Five questions and sample answers are returned | Passed |
+| Invalid Quick Review response | Invalid responses are rejected | Passed |
 
-Automated tests are stored in the `tests/` directory and executed through the GitHub Actions CI pipeline. Additional unit tests were developed for Mock Interview Practice during Sprint 4. Acceptance tests are documented through GitHub Issues.
-
-Automated tests are stored in the `tests/` directory and executed through the GitHub Actions CI pipeline. Acceptance tests are documented through GitHub Issues.
+Automated tests are stored in the `tests/` directory and executed through the GitHub Actions CI pipeline. AI unit tests use simulated Gemini responses to verify normal behavior, output validation, edge cases, and failure handling. Acceptance tests are documented through GitHub Issues.
 
 ## 4. Privacy and Responsible AI
 
